@@ -1,0 +1,7 @@
+﻿  4-1.cpp
+C:\Users\jaloh\Desktop\GAME HACKING\Phase 1 (getting good with c++)\1\Code\4-1\4-1\4-1.cpp(26,20): warning C4778: 'printf' : unterminated format string '%\n'
+C:\Users\jaloh\Desktop\GAME HACKING\Phase 1 (getting good with c++)\1\Code\4-1\4-1\4-1.cpp(26,64): warning C4474: 'printf' : too many arguments passed for format string
+      C:\Users\jaloh\Desktop\GAME HACKING\Phase 1 (getting good with c++)\1\Code\4-1\4-1\4-1.cpp(26,64):
+      placeholders and their parameters expect 0 variadic arguments, but 1 were provided
+  
+  4-1.vcxproj -> C:\Users\jaloh\Desktop\GAME HACKING\Phase 1 (getting good with c++)\1\Code\4-1\x64\Debug\4-1.exe

@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jaloh\\Desktop\\GAME HACKING\\Phase 1 (getting good with c\u002B\u002B)\\1\\Code\\3-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77B8515D-F04D-4DBB-AB75-889C3A7B7F76}|3-1\\3-1.vcxproj|C:\\Users\\jaloh\\Desktop\\GAME HACKING\\Phase 1 (getting good with c\u002B\u002B)\\1\\Code\\3-1\\3-1\\3-1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{77B8515D-F04D-4DBB-AB75-889C3A7B7F76}|3-1\\3-1.vcxproj|solutionrelative:3-1\\3-1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "3-1.cpp",
+              "DocumentMoniker": "C:\\Users\\jaloh\\Desktop\\GAME HACKING\\Phase 1 (getting good with c\u002B\u002B)\\1\\Code\\3-1\\3-1\\3-1.cpp",
+              "RelativeDocumentMoniker": "3-1\\3-1.cpp",
+              "ToolTip": "C:\\Users\\jaloh\\Desktop\\GAME HACKING\\Phase 1 (getting good with c\u002B\u002B)\\1\\Code\\3-1\\3-1\\3-1.cpp",
+              "RelativeToolTip": "3-1\\3-1.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T07:46:40.678Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
